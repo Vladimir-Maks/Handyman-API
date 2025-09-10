@@ -1,0 +1,6 @@
+{
+    "components": [
+        "vms_hud:hud_model"
+    ],
+    "body-type": "static"
+}

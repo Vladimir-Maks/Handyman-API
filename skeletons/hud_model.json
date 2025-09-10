@@ -1,0 +1,14 @@
+{
+  "root": {
+    "nodes": [
+      {
+        "name": "body"
+      }
+    ]
+  },
+  "animations":[
+    "anim1",
+    "anim2",
+    "anim3"
+  ]
+}

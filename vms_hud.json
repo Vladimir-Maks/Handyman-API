@@ -1,0 +1,112 @@
+{
+	"transforms":[
+		{
+			"transform_name" : "vmshud_bazalt_example",
+			"item_position" : [0.3,-0.2,0.3],
+			"item_rotation" : [-20.0,0.0,-10.0],
+			"item_scale" : [0.03,0.03,0.03]
+		},
+		{
+			"transform_name" : "vmshud_flat_item",
+			"item_rotation" : [-90.0,0.0,0.0]
+		}
+	],
+
+	"items":[
+		{
+			"item_name" : "base:bazalt_breaker" , 
+			"model_name" : "vms_icepick", 
+			"transform_preset" : "vmshud_bazalt_example",
+			"manual_animation" : "false",
+			"lmb_animation" : "vms_punch",
+			"rmb_animation" : "vms_use"
+		},
+		{
+			"item_name" : "base:flower.item" ,
+			"transform_preset" : "vmshud_flat_item"
+		},
+		{
+			"item_name" : "base:grass.item" ,
+			"transform_preset" : "vmshud_flat_item"
+		},
+		{
+			"item_name" : "base:wooden_door.item" , 	
+			"item_position" : [0.4,-0.25,0.6]
+		}
+	],
+
+	"animations":[
+		{
+			"animation_name" : "vms_punch",
+			"animation_frame_data" : [
+				{
+					"frame_pos_offset" : [0.0, 0.1, 0.15],
+					"frame_rot_offset" : [-40.0, 0.0, 0.0],
+					"frame_time" : 0.05
+				},
+				{
+					"frame_pos_offset" : [0.0, -0.1, 0.1],
+					"frame_rot_offset" : [-75.0, 0.0, 0.0],
+					"frame_time" : 0.1
+				},
+				{
+					"frame_pos_offset" : [0.0, 0.00, 0.0],
+					"frame_rot_offset" : [0.0, 0.0, 0.0],
+					"frame_type" : "linear", 
+					"frame_time" : 0.1
+				}
+			]
+		},
+		{
+			"animation_name" : "vms_use",
+			"animation_frame_data" : [
+				{
+					"frame_pos_offset" : [0.0, -0.2, 0.0],
+					"frame_rot_offset" : [0.0, 0.0, 0.0],
+					"frame_type" : "linear", 
+					"frame_time" : 0.1
+				}
+			]
+		},
+		{
+			"animation_name" : "vms_block_place",
+			"animation_frame_data" : [
+				{
+					"frame_pos_offset" : [0.0, -0.05, 0.25],
+					"frame_rot_offset" : [-10.0, 0.0, 0.0],
+					"frame_type" : "linear", 
+					"frame_time" : 0.1
+				},
+				{
+					"frame_pos_offset" : [0.0, 0.00, 0.0],
+					"frame_rot_offset" : [0.0, 0.0, 0.0],
+					"frame_type" : "linear", 
+					"frame_time" : 0.15
+				}
+			]
+		},
+		{
+			"animation_name" : "vms_shot",
+			"animation_frame_data" : [
+				{
+					"frame_pos_offset" : [0.0, 0.00, -0.25],
+					"frame_rot_offset" : [5.0, 0.0, 0.0],
+					"frame_type" : "linear", 
+					"frame_time" : 0.025
+				},
+				{
+					"frame_pos_offset" : [0.0, 0.00, -0.35],
+					"frame_rot_offset" : [10.0, 0.0, 0.0],
+					"frame_type" : "linear", 
+					"frame_time" : 0.1
+				},
+				{
+					"frame_pos_offset" : [0.0, 0.00, 0.0],
+					"frame_rot_offset" : [0.0, 0.0, 0.0],
+					"frame_type" : "linear", 
+					"frame_time" : 0.20
+				}
+			]
+		}	
+	]
+}
